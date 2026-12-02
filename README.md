@@ -38,4 +38,4 @@ Abhi M
 
 ## Architecture Diagram
 
-![AWS Architecture](serverless-automation,jpg)
+![AWS Architecture](serverless-automation.jpg)
