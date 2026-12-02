@@ -35,3 +35,7 @@ in the source code.
 
 ## Author
 Abhi M
+
+## Architecture Diagram
+
+![AWS Architecture](serverless-automation,jpg)
